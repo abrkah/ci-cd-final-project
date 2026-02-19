@@ -1,3 +1,4 @@
+HEAD
 # CI/CD Tools and Practices Final Project - JavaScript/Node.js Version
 
 This repository contains a Node.js/Express.js version of the counter service for the Final Project of the Coursera course **CI/CD Tools and Practices**.
@@ -28,3 +29,8 @@ This repository contains a Node.js/Express.js version of the counter service for
 1. **Install dependencies:**
    ```bash
    npm install
+
+## Project Name
+
+ci-cd-final-project
+ 6de0e42 (COMMIT MESSAGE)
